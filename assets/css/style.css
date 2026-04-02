@@ -8,21 +8,26 @@ body {
 h1 {
     color: blue;
     font-family: 'Roboto', sans-serif;
+    text-align: center;
 }
 
 p{
     font-weight: 16px;
     font-family: sans-serif;
     color: red;
+    text-align: center;
 }
 .rrss {
     font-family: sans-serif;
-    font-weight: 16px;
+    font-weight: 10px;
+    color: black;
     text-align: center;
 }
 .container{
     display: flex;
     background-color: lightblue;
+    justify-content: center;
+    align-items: center;
 }
 
 .container div, .container-2, .container-3{
@@ -36,4 +41,6 @@ img{
     padding: 50px;
     width: 200px;
     height: 200px;
+    display: block;
+    margin: auto;
 }
